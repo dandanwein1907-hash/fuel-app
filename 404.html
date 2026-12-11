@@ -23,7 +23,7 @@
         flex: 1;
       }
     </style>
-  <meta name="theme-color" content="#F6F5F1">
+  <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="/fuel-app/favicon.ico"/>
     <link rel="manifest" href="/fuel-app/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/fuel-app/icons/apple-touch-icon.png" />
@@ -31,8 +31,10 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Fuel" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="theme-color" content="#F6F5F1" />
-    <style>html,body{background:#F6F5F1;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}input,textarea{font-size:16px}</style>
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <style>html,body{background:#FFFFFF;}@media (prefers-color-scheme: dark){html,body{background:#000000}}html,body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent}input,textarea{font-size:16px}</style>
     <script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('/fuel-app/sw.js',{scope:'/fuel-app/'}))}</script>
 </head>
 
@@ -41,6 +43,6 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/fuel-app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/fuel-app/_expo/static/js/web/__common-4843582b65a1a5b2b2e811dedc7a72c4.js" defer></script><script src="/fuel-app/_expo/static/js/web/entry-b4ab9f6dd99b019d6afd4b9338dc9b68.js" defer></script>
+  <script src="/fuel-app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/fuel-app/_expo/static/js/web/__common-423558d738fbb51655bd2be3c00f62bf.js" defer></script><script src="/fuel-app/_expo/static/js/web/entry-107fe53eaec49d390e410b7dfe84cb75.js" defer></script>
 </body>
 </html>
