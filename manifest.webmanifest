@@ -1,0 +1,29 @@
+{
+  "name": "Fuel",
+  "short_name": "Fuel",
+  "description": "Food tracker, recipe finder and on-device food AI",
+  "start_url": "/fuel-app/",
+  "scope": "/fuel-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F5F1",
+  "theme_color": "#F6F5F1",
+  "icons": [
+    {
+      "src": "/fuel-app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/fuel-app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/fuel-app/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
